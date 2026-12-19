@@ -1,0 +1,31 @@
+Metadata-Version: 2.2
+Name: india-agricultural-evidence-assistant
+Version: 0.1.0
+Summary: A local, evidence-first agricultural research RAG teaching prototype.
+Requires-Python: <3.14,>=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: chromadb==0.6.3
+Requires-Dist: llama-index-core==0.12.15
+Requires-Dist: llama-index-embeddings-huggingface==0.5.1
+Requires-Dist: llama-index-vector-stores-chroma==0.4.1
+Requires-Dist: pymupdf==1.25.3
+Requires-Dist: rank-bm25==0.2.2
+Requires-Dist: sentence-transformers==3.4.1
+Requires-Dist: streamlit==1.42.0
+Provides-Extra: langchain
+Requires-Dist: langchain-chroma==0.2.2; extra == "langchain"
+Requires-Dist: langchain-huggingface==0.1.2; extra == "langchain"
+Provides-Extra: postgres
+Requires-Dist: psycopg[binary]==3.2.4; extra == "postgres"
+Requires-Dist: pgvector==0.3.6; extra == "postgres"
+Provides-Extra: evaluation
+Requires-Dist: langchain-openai==0.3.0; extra == "evaluation"
+Requires-Dist: ragas==0.2.13; extra == "evaluation"
+Provides-Extra: api
+Requires-Dist: fastapi>=0.115.0; extra == "api"
+Requires-Dist: uvicorn[standard]>=0.30.0; extra == "api"
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.4; extra == "dev"
+Provides-Extra: ocr
+Requires-Dist: pytesseract==0.3.13; extra == "ocr"
+Requires-Dist: Pillow==11.1.0; extra == "ocr"

@@ -1,0 +1,17 @@
+{
+  "source_id": "nice-cg91-depression-chronic-illness",
+  "title": "NICE CG91 — Depression in Adults with a Chronic Physical Health Problem (2009, updated 2018)",
+  "organization": "National Institute for Health and Care Excellence (NICE)",
+  "issued_date": "2018-05-01",
+  "source_url": "https://www.nice.org.uk/guidance/cg91",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "clinical guideline",
+  "status": "official guideline",
+  "validity_start": "2018-05-01",
+  "validity_end": "2026-05-01",
+  "condition": "depression",
+  "specialty": "psychiatry",
+  "study_type": "guideline",
+  "license_note": "Curator-written synthesis of NICE CG91. © NICE 2018. Verify against full NICE guideline at nice.org.uk/guidance/cg91 before clinical application."
+}

@@ -1,0 +1,17 @@
+{
+  "source_id": "esc-heart-failure-2021-psychotropic",
+  "title": "ESC 2021 Guidelines on Heart Failure — Psychotropic Drug Safety and Comorbid Depression",
+  "organization": "European Society of Cardiology",
+  "issued_date": "2021-08-27",
+  "source_url": "https://doi.org/10.1093/eurheartj/ehab368",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "clinical guideline extract",
+  "status": "official guideline",
+  "validity_start": "2021-08-27",
+  "validity_end": "2026-08-27",
+  "condition": "depression",
+  "specialty": "cardiology",
+  "study_type": "guideline",
+  "license_note": "Curator-written synthesis of ESC 2021 HF guideline sections on psychotropic safety. Verify against McDonagh et al. European Heart Journal 2021 before clinical application."
+}

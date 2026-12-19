@@ -1,0 +1,17 @@
+{
+  "source_id": "leader-trial-liraglutide-2016",
+  "title": "LEADER Trial — Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes (2016)",
+  "organization": "Novo Nordisk / LEADER Investigators (Marso et al.)",
+  "issued_date": "2016-07-28",
+  "source_url": "https://doi.org/10.1056/NEJMoa1603827",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "randomised controlled trial synthesis",
+  "status": "peer-reviewed synthesis",
+  "validity_start": "2016-07-28",
+  "validity_end": "2031-07-28",
+  "condition": "type-2-diabetes",
+  "specialty": "endocrinology",
+  "study_type": "rct",
+  "license_note": "Curator-written synthesis of Marso et al. NEJM 2016 (LEADER). Verify all figures against the primary publication. 9,340 participants; median 3.8 years follow-up."
+}

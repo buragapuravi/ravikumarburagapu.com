@@ -1,0 +1,13 @@
+{
+  "source_id": "ssri-elderly-cardiovascular-safety",
+  "title": "SSRI Use in Elderly Patients with Established Cardiovascular Disease",
+  "organization": "Prototype teaching corpus",
+  "issued_date": "2023-09-01",
+  "language": "English",
+  "document_type": "clinical review summary",
+  "status": "peer-reviewed synthesis",
+  "condition": "depression",
+  "specialty": "psychiatry",
+  "study_type": "review",
+  "license_note": "Curator-written synthesis; verify against SADHART, CREATE trials and current prescribing guidelines before clinical use."
+}

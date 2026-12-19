@@ -1,0 +1,13 @@
+{
+  "source_id": "stress-gut-health-overview",
+  "title": "Can Stress Cause Stomach Problems? An Overview",
+  "organization": "Prototype teaching corpus",
+  "issued_date": "2023-06-01",
+  "language": "English",
+  "document_type": "lay health overview",
+  "status": "synthetic teaching document",
+  "condition": "gastroenterology",
+  "specialty": "primary-care",
+  "study_type": "review",
+  "license_note": "Synthetic document designed to demonstrate query expansion from lay vocabulary to clinical terminology."
+}

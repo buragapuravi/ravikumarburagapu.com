@@ -1,0 +1,12 @@
+{
+  "source_id": "demo-aspirin-primary-prevention-aha",
+  "title": "Synthetic Demo Note A — AHA/ACC 2019 Primary Prevention Guideline on Aspirin",
+  "organization": "Prototype teaching corpus",
+  "issued_date": "2019-03-17",
+  "language": "English",
+  "document_type": "synthetic scenario",
+  "status": "synthetic teaching document",
+  "condition": "cardiovascular-prevention",
+  "specialty": "primary-care",
+  "study_type": "guideline"
+}

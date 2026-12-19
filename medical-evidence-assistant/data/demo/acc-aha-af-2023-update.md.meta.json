@@ -1,0 +1,17 @@
+{
+  "source_id": "acc-aha-af-2023",
+  "title": "ACC/AHA 2023 Atrial Fibrillation Guideline Focused Update",
+  "organization": "American College of Cardiology / American Heart Association",
+  "issued_date": "2023-11-30",
+  "source_url": "https://doi.org/10.1016/j.jacc.2023.08.017",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "clinical guideline",
+  "status": "official guideline",
+  "validity_start": "2023-11-30",
+  "validity_end": "2028-11-30",
+  "condition": "atrial-fibrillation",
+  "specialty": "cardiology",
+  "study_type": "guideline",
+  "license_note": "Curator-written synthesis of Joglar et al. JACC 2024 (2023 ACC/AHA/ACCP/HRS AF guideline). Verify against full publication before clinical use."
+}

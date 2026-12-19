@@ -1,0 +1,5 @@
+[server]
+# Disable Streamlit's file watcher for imported modules.
+# Prevents the torch.classes RuntimeError spam in the terminal when PyTorch
+# is installed, since Streamlit cannot introspect torch._classes.__path__.
+fileWatcherType = "none"

@@ -1,0 +1,17 @@
+{
+  "source_id": "nice-af-ng196-2021",
+  "title": "NICE NG196 — Atrial Fibrillation: Diagnosis and Management (2021)",
+  "organization": "National Institute for Health and Care Excellence (NICE)",
+  "issued_date": "2021-04-27",
+  "source_url": "https://www.nice.org.uk/guidance/ng196",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "clinical guideline",
+  "status": "official guideline",
+  "validity_start": "2021-04-27",
+  "validity_end": "2027-04-27",
+  "condition": "atrial-fibrillation",
+  "specialty": "cardiology",
+  "study_type": "guideline",
+  "license_note": "Curator-written synthesis of NICE NG196. © NICE 2021. Verify against full NICE guideline at nice.org.uk/guidance/ng196 before clinical use."
+}

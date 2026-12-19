@@ -1,0 +1,17 @@
+{
+  "source_id": "select-trial-semaglutide-2023",
+  "title": "SELECT Trial — Semaglutide 2.4 mg for Cardiovascular Risk Reduction in Overweight Adults (2023)",
+  "organization": "Novo Nordisk / SELECT Investigators (Lincoff et al.)",
+  "issued_date": "2023-11-11",
+  "source_url": "https://doi.org/10.1056/NEJMoa2307563",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "randomised controlled trial synthesis",
+  "status": "peer-reviewed synthesis",
+  "validity_start": "2023-11-11",
+  "validity_end": "2033-11-11",
+  "condition": "cardiovascular-prevention",
+  "specialty": "cardiology",
+  "study_type": "rct",
+  "license_note": "Curator-written synthesis of Lincoff et al. NEJM 2023 (SELECT trial). Verify all figures against the primary publication before citation. 17,604 participants; median 39.8 months follow-up."
+}

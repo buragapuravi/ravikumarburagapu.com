@@ -1,0 +1,12 @@
+{
+  "source_id": "demo-aspirin-primary-prevention-uspstf",
+  "title": "Synthetic Demo Note B — USPSTF 2022 Recommendation on Aspirin for Primary Prevention",
+  "organization": "Prototype teaching corpus",
+  "issued_date": "2022-04-26",
+  "language": "English",
+  "document_type": "synthetic scenario",
+  "status": "synthetic teaching document",
+  "condition": "cardiovascular-prevention",
+  "specialty": "primary-care",
+  "study_type": "guideline"
+}

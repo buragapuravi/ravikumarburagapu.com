@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Generated vector index (students build this themselves with make ingest)
+data/index/
+
+# Local environment — contains API keys and personal settings
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# macOS
+.DS_Store

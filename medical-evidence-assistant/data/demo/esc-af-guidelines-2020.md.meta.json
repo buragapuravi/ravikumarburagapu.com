@@ -1,0 +1,17 @@
+{
+  "source_id": "esc-af-guidelines-2020",
+  "title": "ESC 2020 Guidelines on the Management of Atrial Fibrillation",
+  "organization": "European Society of Cardiology",
+  "issued_date": "2020-08-28",
+  "source_url": "https://doi.org/10.1093/eurheartj/ehaa612",
+  "source_fetch_date": "2025-01-10",
+  "language": "English",
+  "document_type": "clinical guideline",
+  "status": "official guideline",
+  "validity_start": "2020-08-28",
+  "validity_end": "2026-08-28",
+  "condition": "atrial-fibrillation",
+  "specialty": "cardiology",
+  "study_type": "guideline",
+  "license_note": "Curator-written synthesis of ESC 2020 AF guidelines. Verify against Hindricks et al. European Heart Journal 2021;42(5):373-498 before clinical use."
+}
